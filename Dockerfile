@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM registry.suse.com/bci/bci-base:16.0 AS bci
+FROM registry.suse.com/bci/bci-base:16.1 AS bci
 RUN zypper remove -y container-suseconnect && \
     zypper install -y -t pattern devel_basis && \
     zypper install -y \
